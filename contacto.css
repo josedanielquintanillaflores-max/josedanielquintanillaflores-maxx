@@ -1,0 +1,182 @@
+/* ======== RESET GENERAL ======== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+/* ======== ESTILOS GENERALES ======== */
+body {
+  background: linear-gradient(to bottom, #f8f9fa, #e9ecef);
+  color: #333;
+  line-height: 1.6;
+}
+/* ======== HEADER ======== */
+header {
+  background: #003366; /* Azul corporativo */
+  color: white;
+  padding: 25px 0;
+  text-align: center;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.3);
+}
+/* ======== MENÚ PRINCIPAL ======== */
+nav .menu {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 35px;
+}
+/* ======== SUBMENÚ ======== */
+nav .submenu {
+  display: none;
+  position: absolute;
+  top: 40px;
+  left: 0;
+  background: #004080;
+  list-style: none;
+  padding: 10px 0;
+  min-width: 220px;
+  border-radius: 6px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+  z-index: 10;
+}
+
+nav .submenu li {
+  text-align: left;
+}
+
+nav .submenu a {
+  display: block;
+  padding: 10px 20px;
+  color: white;
+  font-weight: normal;
+}
+
+nav .submenu a:hover {
+  background: #003366;
+}
+
+nav .dropdown:hover .submenu {
+  display: block;
+  animation: fadeIn 0.3s ease;
+}
+/* ======== ANIMACIÓN DEL SUBMENÚ ======== */
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(-5px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+nav .menu li {
+  position: relative;
+}
+
+nav .menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 10px 18px;
+  transition: all 0.3s ease;
+}
+
+nav .menu a:hover {
+  background: #004080;
+  border-radius: 5px;
+  transform: translateY(-2px);
+}
+
+header h1 {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+body {
+  margin: 0;
+  font-family: Helvetica, Arial, sans-serif;
+  background: #F0F2F5;
+  color: #333;
+}
+
+.header {
+  text-align: center;
+  padding: 30px 15px;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: white;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+}
+
+.header p {
+  margin-top: 5px;
+  font-size: 1.2rem;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f8f6fc;
+  margin: 0;
+  padding: 0;
+}
+
+.contacto {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.contacto h2 {
+  text-align: center;
+  color: #4b0082; /* Morado oscuro */
+  margin-bottom: 20px;
+}
+
+.formulario {
+  display: flex;
+  flex-direction: column;
+}
+
+.formulario label {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #333;
+}
+
+.formulario input, 
+.formulario textarea {
+  margin-top: 5px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.formulario input:focus, 
+.formulario textarea:focus {
+  border-color: #a64ca6; /* Rosa pastel */
+  outline: none;
+  box-shadow: 0 0 5px #a64ca6;
+}
+
+button {
+  margin-top: 20px;
+  padding: 12px;
+  background: linear-gradient(135deg, #4b0082, #a64ca6);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #a64ca6, #4b0082);
+}

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página estilo Facebook</title>
+  <link rel="stylesheet" href="face.css">
+    <link rel="stylesheet" href="face.java">
+</head>
+</head>
+<body>
+
+  <!-- Barra superior -->
+  <header class="top-bar">
+    <div class="logo">MiFace</div>
+    <input type="text" placeholder="Buscar en MiFace" class="search-box">
+    <div class="icons">
+      <span id="notifBtn">🔔</span>
+      <span id="msgBtn">💬</span>
+      <span>👤</span>
+    </div>
+  </header>
+
+  <div class="container">
+    <!-- Menú lateral izquierdo -->
+    <aside class="sidebar-left">
+      <ul>
+        <li>🏠 Inicio</li>
+        <li>👥 Amigos</li>
+        <li>🛒 Marketplace</li>
+        <li>📅 Eventos</li>
+        <li>⚙️ Configuración</li>
+      </ul>
+    </aside>
+
+    <!-- Feed central -->
+    <main class="feed">
+      <div class="create-post">
+        <textarea id="postText" placeholder="¿Qué estás pensando?"></textarea>
+        <button id="postBtn">Publicar</button>
+      </div>
+
+      <div id="postsContainer">
+        <!-- Publicaciones se insertan aquí -->
+      </div>
+    </main>
+
+    <!-- Menú lateral derecho -->
+    <aside class="sidebar-right">
+      <h3>Contactos</h3>
+      <ul>
+        <li onclick="openChat('María López')">🟢 María López</li>
+        <li onclick="openChat('Pedro Sánchez')">🟢 Pedro Sánchez</li>
+        <li onclick="openChat('Laura Gómez')">🟢 Laura Gómez</li>
+      </ul>
+    </aside>
+  </div>
+
+  <!-- Ventana de chat -->
+  <div id="chatBox" class="chat-box hidden">
+    <div class="chat-header">
+      <span id="chatName"></span>
+      <button onclick="closeChat()">✖</button>
+    </div>
+    <div class="chat-messages" id="chatMessages"></div>
+    <div class="chat-input">
+      <input type="text" id="chatInput" placeholder="Escribe un mensaje...">
+      <button onclick="sendMessage()">Enviar</button>
+    </div>
+  </div>
+
+  <script src="facebook.js"></script>
+</body>
+</html>
